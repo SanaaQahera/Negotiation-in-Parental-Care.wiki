@@ -43,7 +43,7 @@ A\_i\_res1 = A - A\_i\_res2
 
 ### Bargaining Dynamics :
 
-Once a pair has been selected, they enter the courtship phase. Here, one takes the role of the Buyer and the other the Seller. Dynamics proceed similarly to the model described above.
+Once a pair has been selected, they enter the courtship phase. Here, one takes the role of the Buyer and the other the Seller. Dynamics proceed similarly to the model described above. Buyer makes a bid as per strategy b = B(A\_i\_res2). Seller demands a price s = S(A\_j\_res1). If b\>s, they reach a compromise as per the equation, P = kb + (1-k)s. 
 
 
 
